@@ -28,7 +28,7 @@ This bot provides a powerful pool of support commands to help developers discove
 ## Quick Start
 
 ### Option 1: Webapp Editor (Beta)
-Import the [zbr-export-support-bot.zip](/zbr-export-support-bot.zip) into the [ZBR Webapp](https://zbr-webapp.vercel.app) for a visual development experience:
+Import the [zbr-export-support-bot.zip](/zbr-export-support-bot.zip) into the [ZBR Webapp](https://app.zbrlang.org) for a visual development experience:
 1. Import the project.
 2. Manage commands, variables, and settings visually.
 3. Export your customized version as a ZIP.
@@ -65,4 +65,4 @@ All Rights Reserved. See [LICENSE](LICENSE) for details.
 
 ---
 
-Built with ⚡ by [ZBRLang](https://zbrlang.vercel.app)
+Built with ⚡ by [ZBRLang](https://zbrlang.org)
