@@ -3,7 +3,7 @@
 #type prefix
 #description Provides current statistics about the ZBR language, including total functions, categories, triggers, and the latest version.
 
-ZhttpGet{https://zbrlang.vercel.app/api/stats}
+ZhttpGet{https://zbrlang.org/api/stats}
 ZjsonParse{ZhttpResult}
 Zdescription{# ZBR Statistics
 Current state of the ZBR language}
