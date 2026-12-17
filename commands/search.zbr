@@ -4,7 +4,7 @@
 #description Search for ZBR functions by keyword. Matches against function names and descriptions. Returns up to 10 results.
 
 ZargsCheck{1;1;Usage: !search <keyword>}
-ZhttpGet{https://zbrlang.vercel.app/api/functions_list}
+ZhttpGet{https://zbrlang.org/api/functions_list}
 ZjsonParse{{"data":ZhttpResult}}
 Zvar{kw;Zlowercase{Zmessage{1}}}
 Zvar{ct;1}
